@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: #FAFAFA;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    max-width: 128px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-left: 96px;
+    padding-right: 96px;
+    padding-bottom: 40px;
+    border: 2px solid purple;
+}
+
+
+
+.nav {
+    max-width: 507px;
+    margin: 0 auto;
+    width: 507px;
+    height: 25px;
+    gap: 95px;
+
+}
+
+.navul {
+    display: flex;
+    gap: 95px;
+    padding-top: 13.5px;
+    list-style: none;
+}
+
+.qwe {
+    max-width: 198px;
+    width: 198px;
+    height: 36px;
+    gap: 15.43px;
+    border-radius: 38.57px;
+    display: flex;
+}
+
+.sectionone {
+    max-width: 1440px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.icecream {
+    max-width: 587px;
+    height: 338px;
+    padding-left: 73px;
+    padding-right: 96px;
+    padding-top: 125px;
+    padding-bottom: 125px;
+}
+
+.knopkaones {
+    width: 165px;
+    height: 49;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 13px;
+    padding-right: 50px;
+    padding-bottom: 13px;
+    padding-left: 50px;
+    gap: 10px;
+    border-radius: 5px;
+    background-color: #D23166;
+    color: #FAFAFA;
+    max-width: 165px;
+}
+
+.texnones {
+    font-family: Manrope;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 10%;
+    color: #FFFFFF;
+    padding-bottom: 20px;
+}
+
+.spanone {
+    font-family: Alexandria;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 57.33px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+    color: #D23166;
+}
+
+.ones {
+    font-family: Alexandria;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 57.33px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+    padding-bottom: 16px;
+}
+
+.texttwos {
+    font-family: Manrope;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 27px;
+    letter-spacing: 0%;
+    padding-bottom: 48px;
+}
+
+.sectiontwotext {
+    font-family: Alexandria;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 57.33px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: -7%;
+    text-align: center;
+}
+
+.sectiontwospan {
+    font-family: Alexandria;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 57.33px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: -7%;
+    text-align: center;
+    color: grey;
+}
+
+.sectiontwo {
+    width: 1248;
+    height: 285;
+    angle: 0 deg;
+    opacity: 0.9;
+    top: 69px;
+    padding-bottom: 105px;
+}
+
+.phototwo {
+    max-width: 114px;
+}
+
+.headapp {
+    width: 100%;
+    max-width: 1248px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    padding-bottom: 56px;
+    padding-left: 96px;
+    padding-right: 96px;
+}
+
+.titlesectionthree {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+}
+
+.cards {
+    width: 297px;
+    height: 520px;
+    angle: 0 deg;
+    opacity: 1;
+    max-width: 297px;
+    background-color: #151515;
+    box-shadow: 4px 3px 4px 0px rgba(0, 0, 0, 0.25) inset;
+    border-radius: 35px;
+}
+
+.sectioncards {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1248px;
+    gap: 20px;
+    padding-bottom: 60px;
+    padding-left: 96px;
+    padding-right: 96px;
+}
+
+.titlecards {
+    font-family: Hind Madurai;
+    font-weight: 700;
+    font-size: 26px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-top: 24px;
+    padding-bottom: 18px;
+}
+
+.textcards {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    padding-bottom: 17px;
+}
+
+.pricecards {
+    font-family: Hind Madurai;
+    font-weight: 500;
+    font-size: 26px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    padding-bottom: 16px;
+}
+
+.app {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 60px;
+    padding-top: 60px;
+    padding-left: 96px;
+    padding-right: 96px;
+}
+
+.photothree {
+    max-width: 202px;
+    padding-top: 64px;
+}
+
+.photofour {
+    max-width: 340.2px;
+    padding-top: 48px;
+}
+
+.apptextandimg {
+    max-width: 466px;
+}
+
+.apptitlespan {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+    color: #D23166;
+}
+
+.apptitle {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+    padding-bottom: 16px;
+}
+
+.apptextandimg {
+    padding-top: 124.5px;
+}
+
+.question {
+    background-image: url(./img/img-form-Background.png);
+}
+
+.titlequestion {
+    font-family: Alexandria;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 57.33px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+    text-align: center;
+    max-width: 653px;
+    margin: 0 auto;
+    padding-bottom: 56px;
+    padding-top: 223px;
+    padding-left: 393px;
+    padding-right: 393px;
+}
+
+.questionspan {
+    font-family: Alexandria;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 57.33px;
+    leading-trim: NONE;
+    line-height: 94%;
+    letter-spacing: -7%;
+    text-align: center;
+    color: #D23166;
+}
+
+.inputquestion {
+    font-family: Manrope;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border: none;
+    background-color: transparent;
+    width: 1000px;
+}
+
+.buttonquestion {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    max-width: 134px;
+    margin-left: -6px;
+    border: none;
+    background-color: #D23166;
+    color: #FFFFFF;
+    padding-top: 25.5px;
+    padding-bottom: 25.5px;
+    padding-left: 30px;
+    padding-right: 102px;
+    border-radius: 1000px;
+}
+
+.questiondiv {
+    border: 1px solid white;
+    border-radius: 50px;
+    width: 390px;
+    display: flex;
+}
+
+.positionForQuestion{
+    display: flex;
+    justify-content: center;
+}
+
+.footertext {
+    font-family: Manrope;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 140%;
+    letter-spacing: 1%;
+    max-width: 212px;
+    padding-top: 24px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 103px;
+    padding-bottom: 100px;
+    padding-left: 97px;
+    padding-right: 96px;
+}
+
+.footertitle {
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-bottom: 33px;
+}
+
+.sell {
+    font-family: Hind Madurai;
+    font-weight: 500;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    text-decoration: line-through;
+    padding-right: 170px;
+    padding-top: 5px;
+}
+
+.cardsdisplay {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footerpading {
+    padding-bottom: 24px;
+}
+
+.photomineralku{
+    width: 297px;
+    height: 274px;
+}
+
+.prostamineralka{
+    width: 588px;
+    height: 588px;
+}
+
+.photoapp{
+    width: 782px;
+    height: 810px;
+}
